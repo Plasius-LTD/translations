@@ -109,6 +109,6 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@plasius/schema": "^1.5.1"
+    "@plasius/schema": "^1.5.7"
   }
 }
